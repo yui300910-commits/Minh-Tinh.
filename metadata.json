@@ -1,0 +1,6 @@
+{
+  "name": "Minh Tinh Viện — Kho Lưu Trữ & Mạng Xã Hội Showbiz",
+  "description": "Cổng thông tin lưu trữ hồ sơ nghệ sĩ, doanh nghiệp, mạng xã hội showbiz, confession ẩn danh, sản phẩm phát hành, nhiệm vụ và quản trị tài chính bảo mật riêng tư.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
